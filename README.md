@@ -8,6 +8,7 @@
   <a href="https://github.com/GeiserX/media-download/actions/workflows/tests.yml"><img src="https://img.shields.io/github/actions/workflow/status/GeiserX/media-download/tests.yml?style=flat-square&label=tests" alt="Tests"></a>
   <a href="LICENSE"><img src="https://img.shields.io/github/license/GeiserX/media-download?style=flat-square" alt="License"></a>
   <a href="https://codecov.io/gh/GeiserX/media-download"><img src="https://img.shields.io/codecov/c/github/GeiserX/media-download?style=flat-square" alt="Coverage"></a>
+  <a href="https://owndata.club/projects/wayback-archive/"><img src="https://owndata.club/assets/badge/member.svg" alt="Member of OwnDataClub"></a>
 </p>
 
 Two Python scripts that mirror a publication catalog into a folder: `media-vtt.py` downloads the VTT subtitles of each media item, and `publications-epub.py` downloads the EPUB of each publication. Both keep a SQLite file of what they already fetched, so a rerun only gets what is new. The catalog endpoints in the source are placeholders (`https://place.holder/...`), so neither script runs until you set them.

@@ -25,6 +25,7 @@ on:
     paths:
       - 'docs/**'
       - 'zensical.toml'
+      - 'overrides/**'
       - '.github/workflows/docs.yml'
       - '.github/scripts/site-check.py'
       # Files the pages include with pymdownx.snippets: a change to one must

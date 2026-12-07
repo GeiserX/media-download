@@ -53,7 +53,7 @@ The docs are at [geiserx.github.io/media-download](https://geiserx.github.io/med
 Some links below are referral links — using them supports this project at no extra cost to you.
 
 - [RapidSeedbox](https://members.rapidseedbox.com/aff.php?aff=2342): a managed seedbox, for storing what you download and streaming it with Jellyfin or Plex.
-- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): up to 20% off your first 12+ month plan, for a Linux VPS to run media-download unattended.
+- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): up to 20% off your first 12+ month plan (new customers), for a Linux VPS to run media-download unattended.
 
 Every GeiserX discount and way to help is on [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
 

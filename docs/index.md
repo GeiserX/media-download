@@ -85,9 +85,9 @@ hide:
 - A security problem: follow the [security policy](https://github.com/GeiserX/media-download/blob/main/SECURITY.md), never a public issue.
 - Running the tests or changing the code: [Development](development.md).
 
-## Support this project
+## Useful tools & discounts
 
-See [Support this project](support.md) for hosting offers and ways to fund development.
+Looking for a managed seedbox, or a VPS (up to 20% off) to run media-download unattended? See [Tools & Discounts](tools.md).
 
 ## License
 

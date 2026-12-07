@@ -4,8 +4,8 @@ Tools and discounts that pair well with media-download, for running it unattende
 
 ## Recommended tools
 
-- **[RapidSeedbox](https://members.rapidseedbox.com/aff.php?aff=2342)** — a managed seedbox, for storing what you download and streaming it with Jellyfin or Plex.
-- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Linux VPS to run media-download unattended; **up to 20% off** your first 12+ month plan (code `ZETQINFOOMAB`).
+- **[RapidSeedbox](https://members.rapidseedbox.com/aff.php?aff=2342)** — a managed seedbox, to run media-download unattended and keep the subtitles and books it saves off your own machine.
+- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Linux VPS to run media-download unattended; **up to 20% off** your first 12+ month plan (new customers, code `ZETQINFOOMAB`).
 
 ## Companion projects
 

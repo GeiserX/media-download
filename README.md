@@ -48,20 +48,16 @@ The docs are at [geiserx.github.io/media-download](https://geiserx.github.io/med
 | [web-mirror](https://github.com/GeiserX/web-mirror) | Mirror a web page to a local server for offline access |
 | [n8n-nodes-way-cms](https://github.com/GeiserX/n8n-nodes-way-cms) (archived) | n8n community node for Way-CMS archived web content management |
 
-## Support this project
+## Useful tools & discounts
 
-**Disclosure.** The links below are affiliate links. The maintainer may earn a commission at no extra cost to you.
+If you want media-download to run unattended, these pair well with it:
 
-- Get [20% off your first eligible Hostinger VPS plan](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) with code `ZETQINFOOMAB`.
-- Get [$20 in Railway starter credit](https://railway.com?referralCode=QfZlHJ) when you sign up through the link and upgrade to a paid plan.
-- [Stream with Jellyfin or Plex on a managed RapidSeedbox](https://members.rapidseedbox.com/aff.php?aff=2342) with a compatible plan.
+- **[RapidSeedbox](https://members.rapidseedbox.com/aff.php?aff=2342)** — a managed seedbox, for storing what you download and streaming it with Jellyfin or Plex.
+- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Linux VPS to run media-download unattended; **up to 20% off** your first 12+ month plan (code `ZETQINFOOMAB`).
+- **[CashPilot](https://github.com/GeiserX/CashPilot)** — another project by the same author: a self-hosted dashboard that puts idle homelab hardware to work.
+- More tools and discounts across GeiserX projects: **[geiserx.github.io/referrals](https://geiserx.github.io/referrals/)**.
 
-[CashPilot](https://github.com/GeiserX/CashPilot) can earn passive income by running apps on a machine you already have.
-Earnings depend on your country, ISP and hardware. CashPilot's referral links also support GeiserX projects.
-
-Find more offers in the [GeiserX referral directory](https://geiserx.github.io/referrals/).
-
-Star the project on GitHub or give directly through [GitHub Sponsors](https://github.com/sponsors/geiserx), [Patreon](https://www.patreon.com/geiser) or [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
+<sub>Some links above may be affiliate links — if you use them, the author may earn a small commission at no extra cost to you, which helps keep this project maintained. Direct support: [GitHub Sponsors](https://github.com/sponsors/geiserx) · [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).</sub>
 
 ## License
 

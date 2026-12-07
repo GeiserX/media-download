@@ -85,6 +85,10 @@ hide:
 - A security problem: follow the [security policy](https://github.com/GeiserX/media-download/blob/main/SECURITY.md), never a public issue.
 - Running the tests or changing the code: [Development](development.md).
 
+## Support this project
+
+See [Support this project](support.md) for hosting offers and ways to fund development.
+
 ## License
 
 media-download is released under the [GPL-3.0-or-later](https://github.com/GeiserX/media-download/blob/main/LICENSE) license.

@@ -1,3 +1,8 @@
+---
+title: "Fix placeholder URLs, LANG locale errors, and failed items"
+description: "Resolve NameResolutionError, shell LANG locale leaks, /vtts permission errors, missing unit.db, silent exit-0 failures, and stuck failed rows in media.db."
+---
+
 # Troubleshooting
 
 Once they have started, both scripts exit 0 even when nothing was downloaded: a missing catalog, a missing `unit.db` and every failed item all end in exit code 0. A scheduler or `docker compose ps` will not tell you a run failed. Read the log.

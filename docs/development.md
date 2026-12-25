@@ -1,3 +1,8 @@
+---
+title: "Run mocked pytest tests, Docker builds, and Zensical docs"
+description: "Set up a local venv, run offline mocked pytest with coverage, build Dockerfile-media and Dockerfile-epubs, and check the Zensical docs site locally."
+---
+
 # Development
 
 ## Set up

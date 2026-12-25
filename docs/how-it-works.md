@@ -1,3 +1,8 @@
+---
+title: "How catalog indexing, SQLite state, and retries work"
+description: "Step-by-step flow for media-vtt.py and publications-epub.py: gzipped JSON and SQLite catalog parsing, file naming, retry backoff, and SQLite state tables."
+---
+
 # How it works
 
 Two independent scripts, one catalog. Neither talks to the other; they share only the `LANG` setting and the compose file.

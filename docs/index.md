@@ -1,4 +1,6 @@
 ---
+title: "VTT subtitle and EPUB catalog downloader in Python"
+description: "Two Python scripts that mirror a publication catalog's VTT subtitles and EPUBs into a local folder, tracking downloaded items in SQLite to skip repeats."
 hide:
   - navigation
 ---

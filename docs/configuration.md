@@ -1,3 +1,8 @@
+---
+title: "Environment variables, catalog endpoints, and Compose setup"
+description: "Reference for LANG, OUTPUT_PATH, DB_PATH, and UNIT_DB_PATH defaults, the catalog URL placeholders in both scripts, and the shipped docker-compose.yml."
+---
+
 # Configuration
 
 Settings come from environment variables. The catalog's address is not a setting: it is written in the source, as a placeholder, and you edit it there.

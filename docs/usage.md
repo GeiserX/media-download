@@ -1,3 +1,8 @@
+---
+title: "Run one or both scripts, re-run incrementally, and read logs"
+description: "Run media-vtt.py and publications-epub.py with Docker or Python, inspect incremental SQLite retry statuses, read DEBUG logs, and query media.db or pubs.db."
+---
+
 # Usage
 
 Both scripts take no arguments. They read their settings from environment variables ([Configuration](configuration.md)), fetch the catalog, work through it item by item, and exit.

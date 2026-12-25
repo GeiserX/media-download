@@ -1,3 +1,8 @@
+---
+title: "Seedbox, VPS hosting, and companion tools for mirroring"
+description: "Recommended managed seedbox and discounted Hostinger VPS options for running media-download unattended, plus companion projects and ways to support."
+---
+
 # Useful tools & discounts
 
 Tools and discounts that pair well with media-download, for running it unattended and storing what it fetches.

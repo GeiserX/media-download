@@ -1,3 +1,8 @@
+---
+title: "Set catalog endpoints and run with Docker or Python"
+description: "Replace the placeholder catalog URLs in both scripts, add unit.db for EPUBs, and run media-vtt.py and publications-epub.py with Docker Compose or Python."
+---
+
 # Getting started
 
 media-download is two scripts. `media-vtt.py` saves subtitles, `publications-epub.py` saves EPUBs. Both read one publication catalog, and the address of that catalog is not in the repository: every endpoint in the source is a placeholder, `https://place.holder/...`. So the first step is always the same: tell the scripts where the catalog is.
